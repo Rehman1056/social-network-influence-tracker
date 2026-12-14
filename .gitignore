@@ -1,0 +1,32 @@
+# Document / report files (never upload)
+*.docx
+*.DOCX
+
+# Local review report
+GITHUB_PUSH_REVIEW.md
+
+# Environment & secrets
+.env
+.env.*
+
+# macOS OS files
+.DS_Store
+**/.DS_Store
+
+# C/C++ compiled binaries, objects, and debug symbols
+src/main
+*.o
+*.out
+*.exe
+*.dSYM/
+**/*.dSYM/
+src/build/
+build/
+
+# IDE / editor workspace files
+.vscode/
+
+# Logs and temporary files
+*.log
+*.tmp
+*~
